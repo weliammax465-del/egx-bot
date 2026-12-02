@@ -1,0 +1,29 @@
+{
+  "report_date": "2026-12-02",
+  "strategy": "Pre-Breakout Scanner",
+  "recommendations": [
+    {
+      "ticker": "UNIT",
+      "score": 65,
+      "price": 16.89,
+      "type": "ACCUMULATING",
+      "distance_pct": 0.77,
+      "ema_value": 17.02,
+      "consolidation_pct": 28.66,
+      "volume_trend": "rising",
+      "rsi": 51.4,
+      "adx": 20.2,
+      "higher_lows": true,
+      "stop_loss": 0,
+      "target": 0
+    }
+  ],
+  "current_prices": {
+    "UNIT": 16.89
+  },
+  "total_recommendations": 1,
+  "approaching_count": 0,
+  "accumulating_count": 1,
+  "buy_count": 0,
+  "wait_count": 0
+}
