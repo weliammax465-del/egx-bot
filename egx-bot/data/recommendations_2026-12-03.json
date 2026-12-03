@@ -1,0 +1,45 @@
+{
+  "report_date": "2026-12-03",
+  "strategy": "Pre-Breakout Scanner",
+  "recommendations": [
+    {
+      "ticker": "UNIT",
+      "score": 47,
+      "price": 16.4,
+      "type": "ACCUMULATING",
+      "distance_pct": 3.44,
+      "ema_value": 16.98,
+      "consolidation_pct": 29.51,
+      "volume_trend": "rising",
+      "rsi": 47.5,
+      "adx": 18.4,
+      "higher_lows": true,
+      "stop_loss": 0,
+      "target": 0
+    },
+    {
+      "ticker": "RAKT",
+      "score": 50,
+      "price": 21.35,
+      "type": "ACCUMULATING",
+      "distance_pct": 4.49,
+      "ema_value": 22.35,
+      "consolidation_pct": 7.73,
+      "volume_trend": "flat",
+      "rsi": 40.8,
+      "adx": 20.5,
+      "higher_lows": false,
+      "stop_loss": 0,
+      "target": 0
+    }
+  ],
+  "current_prices": {
+    "UNIT": 16.4,
+    "RAKT": 21.35
+  },
+  "total_recommendations": 2,
+  "approaching_count": 0,
+  "accumulating_count": 2,
+  "buy_count": 0,
+  "wait_count": 0
+}
