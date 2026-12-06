@@ -1,0 +1,61 @@
+{
+  "report_date": "2026-12-06",
+  "strategy": "Pre-Breakout Scanner",
+  "recommendations": [
+    {
+      "ticker": "UNIT",
+      "score": 60,
+      "price": 16.5,
+      "type": "ACCUMULATING",
+      "distance_pct": 2.8,
+      "ema_value": 16.98,
+      "consolidation_pct": 29.33,
+      "volume_trend": "rising",
+      "rsi": 48.2,
+      "adx": 17.6,
+      "higher_lows": true,
+      "stop_loss": 0,
+      "target": 0
+    },
+    {
+      "ticker": "ALCN",
+      "score": 48,
+      "price": 31.13,
+      "type": "ACCUMULATING",
+      "distance_pct": 2.71,
+      "ema_value": 32.0,
+      "consolidation_pct": 11.53,
+      "volume_trend": "flat",
+      "rsi": 44.8,
+      "adx": 26.3,
+      "higher_lows": true,
+      "stop_loss": 0,
+      "target": 0
+    },
+    {
+      "ticker": "CSAG",
+      "score": 47,
+      "price": 34.34,
+      "type": "ACCUMULATING",
+      "distance_pct": 4.98,
+      "ema_value": 36.14,
+      "consolidation_pct": 16.28,
+      "volume_trend": "rising",
+      "rsi": 40.2,
+      "adx": 18.9,
+      "higher_lows": false,
+      "stop_loss": 0,
+      "target": 0
+    }
+  ],
+  "current_prices": {
+    "UNIT": 16.5,
+    "ALCN": 31.13,
+    "CSAG": 34.34
+  },
+  "total_recommendations": 3,
+  "approaching_count": 0,
+  "accumulating_count": 3,
+  "buy_count": 0,
+  "wait_count": 0
+}
