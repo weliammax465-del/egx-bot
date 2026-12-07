@@ -1,0 +1,61 @@
+{
+  "report_date": "2026-12-07",
+  "strategy": "Pre-Breakout Scanner",
+  "recommendations": [
+    {
+      "ticker": "MFPC",
+      "score": 50,
+      "price": 38.2,
+      "type": "ACCUMULATING",
+      "distance_pct": 5.95,
+      "ema_value": 40.62,
+      "consolidation_pct": 23.51,
+      "volume_trend": "rising",
+      "rsi": 45.4,
+      "adx": 27.7,
+      "higher_lows": true,
+      "stop_loss": 0,
+      "target": 0
+    },
+    {
+      "ticker": "UNIT",
+      "score": 70,
+      "price": 16.5,
+      "type": "APPROACHING",
+      "distance_pct": 2.69,
+      "ema_value": 16.96,
+      "consolidation_pct": 29.33,
+      "volume_trend": "rising",
+      "rsi": 48.2,
+      "adx": 16.8,
+      "higher_lows": true,
+      "stop_loss": 13.74,
+      "target": 19.72
+    },
+    {
+      "ticker": "SCTS",
+      "score": 60,
+      "price": 494.91,
+      "type": "ACCUMULATING",
+      "distance_pct": 2.56,
+      "ema_value": 507.93,
+      "consolidation_pct": 23.79,
+      "volume_trend": "rising",
+      "rsi": 50.5,
+      "adx": 27.2,
+      "higher_lows": false,
+      "stop_loss": 0,
+      "target": 0
+    }
+  ],
+  "current_prices": {
+    "MFPC": 38.2,
+    "UNIT": 16.5,
+    "SCTS": 494.91
+  },
+  "total_recommendations": 3,
+  "approaching_count": 1,
+  "accumulating_count": 2,
+  "buy_count": 0,
+  "wait_count": 0
+}
