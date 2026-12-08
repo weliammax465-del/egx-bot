@@ -1,0 +1,45 @@
+{
+  "report_date": "2026-12-08",
+  "strategy": "Pre-Breakout Scanner",
+  "recommendations": [
+    {
+      "ticker": "MFPC",
+      "score": 50,
+      "price": 37.6,
+      "type": "ACCUMULATING",
+      "distance_pct": 7.15,
+      "ema_value": 40.5,
+      "consolidation_pct": 23.88,
+      "volume_trend": "rising",
+      "rsi": 43.3,
+      "adx": 27.1,
+      "higher_lows": true,
+      "stop_loss": 0,
+      "target": 0
+    },
+    {
+      "ticker": "UNIT",
+      "score": 70,
+      "price": 16.67,
+      "type": "APPROACHING",
+      "distance_pct": 1.62,
+      "ema_value": 16.94,
+      "consolidation_pct": 28.43,
+      "volume_trend": "rising",
+      "rsi": 49.9,
+      "adx": 16.0,
+      "higher_lows": true,
+      "stop_loss": 13.76,
+      "target": 19.86
+    }
+  ],
+  "current_prices": {
+    "MFPC": 37.6,
+    "UNIT": 16.67
+  },
+  "total_recommendations": 2,
+  "approaching_count": 1,
+  "accumulating_count": 1,
+  "buy_count": 0,
+  "wait_count": 0
+}
