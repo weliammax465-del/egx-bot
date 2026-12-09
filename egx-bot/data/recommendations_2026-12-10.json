@@ -1,0 +1,29 @@
+{
+  "report_date": "2026-12-10",
+  "strategy": "Pre-Breakout Scanner",
+  "recommendations": [
+    {
+      "ticker": "RACC",
+      "score": 60,
+      "price": 8.06,
+      "type": "ACCUMULATING",
+      "distance_pct": 2.96,
+      "ema_value": 8.31,
+      "consolidation_pct": 18.86,
+      "volume_trend": "rising",
+      "rsi": 49.1,
+      "adx": 32.6,
+      "higher_lows": false,
+      "stop_loss": 0,
+      "target": 0
+    }
+  ],
+  "current_prices": {
+    "RACC": 8.06
+  },
+  "total_recommendations": 1,
+  "approaching_count": 0,
+  "accumulating_count": 1,
+  "buy_count": 0,
+  "wait_count": 0
+}
