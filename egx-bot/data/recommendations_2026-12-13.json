@@ -1,0 +1,29 @@
+{
+  "report_date": "2026-12-13",
+  "strategy": "Pre-Breakout Scanner",
+  "recommendations": [
+    {
+      "ticker": "UNIT",
+      "score": 70,
+      "price": 16.68,
+      "type": "APPROACHING",
+      "distance_pct": 1.39,
+      "ema_value": 16.91,
+      "consolidation_pct": 24.4,
+      "volume_trend": "rising",
+      "rsi": 50.2,
+      "adx": 15.2,
+      "higher_lows": true,
+      "stop_loss": 13.78,
+      "target": 19.82
+    }
+  ],
+  "current_prices": {
+    "UNIT": 16.68
+  },
+  "total_recommendations": 1,
+  "approaching_count": 1,
+  "accumulating_count": 0,
+  "buy_count": 0,
+  "wait_count": 0
+}
