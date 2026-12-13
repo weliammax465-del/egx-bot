@@ -1,0 +1,45 @@
+{
+  "report_date": "2026-12-14",
+  "strategy": "Pre-Breakout Scanner",
+  "recommendations": [
+    {
+      "ticker": "SCTS",
+      "score": 75,
+      "price": 503.0,
+      "type": "APPROACHING",
+      "distance_pct": 0.88,
+      "ema_value": 507.44,
+      "consolidation_pct": 23.41,
+      "volume_trend": "rising",
+      "rsi": 52.2,
+      "adx": 25.2,
+      "higher_lows": true,
+      "stop_loss": 429.26,
+      "target": 581.19
+    },
+    {
+      "ticker": "SMFR",
+      "score": 70,
+      "price": 217.77,
+      "type": "APPROACHING",
+      "distance_pct": -0.01,
+      "ema_value": 217.75,
+      "consolidation_pct": 18.37,
+      "volume_trend": "rising",
+      "rsi": 49.7,
+      "adx": 33.8,
+      "higher_lows": false,
+      "stop_loss": 195.3,
+      "target": 240.23
+    }
+  ],
+  "current_prices": {
+    "SCTS": 503.0,
+    "SMFR": 217.77
+  },
+  "total_recommendations": 2,
+  "approaching_count": 2,
+  "accumulating_count": 0,
+  "buy_count": 0,
+  "wait_count": 0
+}
