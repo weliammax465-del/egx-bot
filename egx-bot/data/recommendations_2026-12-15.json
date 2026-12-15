@@ -1,0 +1,29 @@
+{
+  "report_date": "2026-12-15",
+  "strategy": "Pre-Breakout Scanner",
+  "recommendations": [
+    {
+      "ticker": "ASCM",
+      "score": 75,
+      "price": 49.97,
+      "type": "APPROACHING",
+      "distance_pct": 1.75,
+      "ema_value": 50.86,
+      "consolidation_pct": 38.8,
+      "volume_trend": "rising",
+      "rsi": 48.6,
+      "adx": 35.4,
+      "higher_lows": true,
+      "stop_loss": 40.97,
+      "target": 59.86
+    }
+  ],
+  "current_prices": {
+    "ASCM": 49.97
+  },
+  "total_recommendations": 1,
+  "approaching_count": 1,
+  "accumulating_count": 0,
+  "buy_count": 0,
+  "wait_count": 0
+}
