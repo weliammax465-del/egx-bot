@@ -1,0 +1,77 @@
+{
+  "report_date": "2026-12-16",
+  "strategy": "Pre-Breakout Scanner",
+  "recommendations": [
+    {
+      "ticker": "SCTS",
+      "score": 57,
+      "price": 482.21,
+      "type": "ACCUMULATING",
+      "distance_pct": 4.62,
+      "ema_value": 505.56,
+      "consolidation_pct": 24.42,
+      "volume_trend": "rising",
+      "rsi": 45.9,
+      "adx": 22.5,
+      "higher_lows": true,
+      "stop_loss": 0,
+      "target": 0
+    },
+    {
+      "ticker": "IFAP",
+      "score": 55,
+      "price": 15.77,
+      "type": "ACCUMULATING",
+      "distance_pct": 7.24,
+      "ema_value": 17.0,
+      "consolidation_pct": 10.84,
+      "volume_trend": "rising",
+      "rsi": 40.9,
+      "adx": 21.6,
+      "higher_lows": true,
+      "stop_loss": 0,
+      "target": 0
+    },
+    {
+      "ticker": "FWRY",
+      "score": 53,
+      "price": 17.45,
+      "type": "ACCUMULATING",
+      "distance_pct": 2.53,
+      "ema_value": 17.9,
+      "consolidation_pct": 13.12,
+      "volume_trend": "flat",
+      "rsi": 45.2,
+      "adx": 19.4,
+      "higher_lows": true,
+      "stop_loss": 0,
+      "target": 0
+    },
+    {
+      "ticker": "NCCW",
+      "score": 50,
+      "price": 5.29,
+      "type": "ACCUMULATING",
+      "distance_pct": 5.98,
+      "ema_value": 5.63,
+      "consolidation_pct": 14.37,
+      "volume_trend": "rising",
+      "rsi": 45.3,
+      "adx": 18.7,
+      "higher_lows": true,
+      "stop_loss": 0,
+      "target": 0
+    }
+  ],
+  "current_prices": {
+    "SCTS": 482.21,
+    "IFAP": 15.77,
+    "FWRY": 17.45,
+    "NCCW": 5.29
+  },
+  "total_recommendations": 4,
+  "approaching_count": 0,
+  "accumulating_count": 4,
+  "buy_count": 0,
+  "wait_count": 0
+}
