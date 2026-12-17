@@ -1,0 +1,93 @@
+{
+  "report_date": "2026-12-17",
+  "strategy": "Pre-Breakout Scanner",
+  "recommendations": [
+    {
+      "ticker": "IFAP",
+      "score": 50,
+      "price": 15.48,
+      "type": "ACCUMULATING",
+      "distance_pct": 8.35,
+      "ema_value": 16.89,
+      "consolidation_pct": 11.56,
+      "volume_trend": "rising",
+      "rsi": 37.4,
+      "adx": 20.9,
+      "higher_lows": true,
+      "stop_loss": 0,
+      "target": 0
+    },
+    {
+      "ticker": "NCCW",
+      "score": 45,
+      "price": 5.27,
+      "type": "ACCUMULATING",
+      "distance_pct": 5.92,
+      "ema_value": 5.6,
+      "consolidation_pct": 14.42,
+      "volume_trend": "rising",
+      "rsi": 45.0,
+      "adx": 16.3,
+      "higher_lows": false,
+      "stop_loss": 0,
+      "target": 0
+    },
+    {
+      "ticker": "FWRY",
+      "score": 53,
+      "price": 17.9,
+      "type": "ACCUMULATING",
+      "distance_pct": -0.15,
+      "ema_value": 17.87,
+      "consolidation_pct": 12.35,
+      "volume_trend": "flat",
+      "rsi": 51.3,
+      "adx": 18.8,
+      "higher_lows": true,
+      "stop_loss": 0,
+      "target": 0
+    },
+    {
+      "ticker": "TAQA",
+      "score": 45,
+      "price": 13.04,
+      "type": "ACCUMULATING",
+      "distance_pct": 7.21,
+      "ema_value": 14.05,
+      "consolidation_pct": 11.81,
+      "volume_trend": "rising",
+      "rsi": 39.4,
+      "adx": 31.4,
+      "higher_lows": false,
+      "stop_loss": 0,
+      "target": 0
+    },
+    {
+      "ticker": "CICH",
+      "score": 45,
+      "price": 9.75,
+      "type": "ACCUMULATING",
+      "distance_pct": 7.31,
+      "ema_value": 10.52,
+      "consolidation_pct": 11.79,
+      "volume_trend": "rising",
+      "rsi": 40.0,
+      "adx": 40.5,
+      "higher_lows": false,
+      "stop_loss": 0,
+      "target": 0
+    }
+  ],
+  "current_prices": {
+    "IFAP": 15.48,
+    "NCCW": 5.27,
+    "FWRY": 17.9,
+    "TAQA": 13.04,
+    "CICH": 9.75
+  },
+  "total_recommendations": 5,
+  "approaching_count": 0,
+  "accumulating_count": 5,
+  "buy_count": 0,
+  "wait_count": 0
+}
